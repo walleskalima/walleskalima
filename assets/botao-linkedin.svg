@@ -23,5 +23,5 @@
 <g transform="translate(48,42)"><rect x="-17" y="-17" width="34" height="34" rx="8" fill="#fff"/><text x="0" y="9" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="900" fill="#E4769F">in</text></g>
 <text x="84" y="40" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="900" fill="#fff">LinkedIn</text>
 <text x="84" y="64" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#FFE6F0">/in/walleskalima</text>
-<g transform="translate(388,42)"><path class="beat" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.9)" fill="#fff" opacity="1"/></g>
+<g transform="translate(388,42) scale(0.9)"><path class="beat" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" fill="#fff" opacity="1"/></g>
 </svg>

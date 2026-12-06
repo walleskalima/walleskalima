@@ -23,5 +23,5 @@
 <g transform="translate(48,42)"><rect x="-18" y="-13" width="36" height="26" rx="5" fill="#fff"/><path d="M-16,-10 L0,3 L16,-10" stroke="#E4769F" stroke-width="3" fill="none" stroke-linejoin="round"/></g>
 <text x="84" y="40" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="900" fill="#fff">E-mail</text>
 <text x="84" y="64" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#FFE6F0">walleskafl@gmail.com</text>
-<g transform="translate(388,42)"><path class="beat" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.9)" fill="#fff" opacity="1"/></g>
+<g transform="translate(388,42) scale(0.9)"><path class="beat" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" fill="#fff" opacity="1"/></g>
 </svg>

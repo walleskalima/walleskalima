@@ -31,6 +31,6 @@
   <circle r="42" fill="none" stroke="#E4769F" stroke-width="22" stroke-dasharray="22 44" opacity=".9"/>
   <circle r="18" fill="#FBD3E4" stroke="#E4769F" stroke-width="3"/>
 </g></g>
-<g transform="translate(800,50)"><path class="float2" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.8)" fill="#E4769F" opacity="0.8"/></g>
-<g transform="translate(770,120)"><path class="twinkle" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10Z" transform="scale(0.8)" fill="#F7B6D2"/></g>
+<g transform="translate(800,50) scale(0.8)"><path class="float2" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" fill="#E4769F" opacity="0.8"/></g>
+<g transform="translate(770,120) scale(0.8)"><path class="twinkle" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10Z" fill="#F7B6D2"/></g>
 </svg>

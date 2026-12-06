@@ -24,7 +24,7 @@
   <line x1="0" y1="54" x2="970" y2="54" stroke="#F7B6D2" stroke-width="3"/>
   <circle cx="30" cy="27" r="8" fill="#fff"/><circle cx="54" cy="27" r="8" fill="#fff"/><circle cx="78" cy="27" r="8" fill="#E4769F"/>
   <text x="485.0" y="34" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Consolas','DejaVu Sans Mono',monospace" font-size="17" font-weight="700" fill="#B9466F">caixinha-de-ferramentas</text>
-  <g transform="translate(936,25)"><path class="beat" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.75)" fill="#E4769F" opacity="1"/></g>
+  <g transform="translate(936,25) scale(0.75)"><path class="beat" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" fill="#E4769F" opacity="1"/></g>
   <text x="34" y="92" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="900" fill="#E4769F" letter-spacing="1.5">FRONT-END</text>
 <rect x="34" y="106" width="98" height="36" rx="18" fill="#FBD3E4" stroke="#E4769F" stroke-width="2"/>
 <text x="83" y="130" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Angular</text>

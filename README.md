@@ -59,19 +59,14 @@
 
 <p align="center">
   <a href="https://github.com/walleskalima/Piscina">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=walleskalima&repo=Piscina&bg_color=FFF5F9&title_color=D6336C&icon_color=E4769F&text_color=6B3F52&border_color=F7A1C4" alt="Piscina" />
+    <img src="https://img.shields.io/badge/%F0%9F%8F%8A%E2%80%8D%E2%99%80%EF%B8%8F%20Piscina-treino%20e%20mini%20moulinette%20pra%2042%20SP-F7A1C4?style=for-the-badge&labelColor=E4769F" alt="Piscina" />
   </a>
 </p>
 
 ### 📊 Meu GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=walleskalima&show_icons=true&count_private=true&bg_color=FFF5F9&title_color=D6336C&icon_color=E4769F&text_color=6B3F52&border_color=F7A1C4" alt="estatísticas" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=walleskalima&layout=compact&bg_color=FFF5F9&title_color=D6336C&text_color=6B3F52&border_color=F7A1C4" alt="linguagens" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=walleskalima&bg_color=FFF5F9&color=D6336C&line=F7A1C4&point=E4769F&area=true&area_color=FBC4DA&hide_border=true" alt="atividade" />
+  <img src="https://streak-stats.demolab.com?user=walleskalima&locale=pt_BR&hide_border=false&border_radius=14&background=FFF5F9&border=F7A1C4&stroke=FBC4DA&ring=E4769F&fire=D6336C&currStreakNum=D6336C&sideNums=E4769F&currStreakLabel=D6336C&sideLabels=8A3D5E&dates=B07A92" alt="sequência de contribuições" />
 </p>
 
 ---

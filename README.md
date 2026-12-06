@@ -1,55 +1,86 @@
-<div style="display: flex; align-items: center; justify-content: center; flex-direction: column; background-color: #f0f0f0; padding: 20px; border-radius: 10px;">
-
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=663399&height=120&section=header" style="border: 2px solid #fff; border-radius: 10px; margin-bottom: 20px;"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE4EF,50:FBC4DA,100:F7A1C4&height=170&section=header&text=Walleska%20Lima&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=dev%20front-end%20%E2%80%A2%20S%C3%A3o%20Paulo&descSize=18&descAlignY=58&descColor=FFFFFF&animation=fadeIn" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=663399&size=35&center=true&vCenter=true&width=1000&lines=Oiee!+Eu+sou+a+Walleska+Lima;Tenho+22+anos;Sou+de+São+Paulo,+SP;Estudante+de+Análise+e+Desenvolvimento+de+Sistemas;na+São+Paulo+Tech+School;Bem+Vindo(a)!+:%29" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=26&duration=3200&pause=900&color=E4769F&center=true&vCenter=true&width=640&lines=Oiee!+Eu+sou+a+Walleska;Dev+Front-end+com+carinho+pelo+UI;Tecn%C3%B3loga+em+ADS+pela+SPTech;Rumo+%C3%A0+Piscina+da+42+SP;Bem-vindo(a)!+%3A)" alt="Oiee! Eu sou a Walleska" />
 </p>
 
-<br>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=walleskalima&label=visitas&color=F7A1C4&style=for-the-badge" alt="visitas" />
+</p>
 
-<div align="center" style="margin-top: 20px;">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=walleskalima&bg_color=0d1117&color=663399&line=663399&point=ffffff&area=true&hide_border=true" alt="Walleska's GitHub Activity Graph">
+---
+
+### 🎀 Sobre mim
+
+- 💻 Desenvolvedora com foco em **front-end e UI**: gosto de interfaces bonitas, responsivas e fáceis de usar
+- 🎓 Tecnóloga em **Análise e Desenvolvimento de Sistemas** pela **SPTech School**
+- 🧾 Já trabalhei com sistema de faturamento em **Angular + Java Spring Boot**, além de suporte N1 e FinOps/Dados
+- 🏊‍♀️ Selecionada para a **Piscina da 42 São Paulo** (jan/2027), treinando **C** todos os dias
+- 📍 São Paulo, SP
+
+---
+
+### 🌸 Front-end
+
+![Angular](https://img.shields.io/badge/Angular-F7A1C4?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-F7A1C4?style=for-the-badge&logo=react&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-F7A1C4?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-F7A1C4?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7A1C4?style=for-the-badge&logo=javascript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-F7A1C4?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-F7A1C4?style=for-the-badge&logo=css3&logoColor=white)
+
+### 🩷 Back-end & Dados
+
+![Java](https://img.shields.io/badge/Java-E4769F?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-E4769F?style=for-the-badge&logo=springboot&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL%20%2F%20PL--SQL-E4769F?style=for-the-badge&logo=databricks&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-E4769F?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-E4769F?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-E4769F?style=for-the-badge&logo=powerbi&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-E4769F?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+### 🎀 Ferramentas & jeito de trabalhar
+
+![Git](https://img.shields.io/badge/Git-C9577F?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-C9577F?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-C9577F?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-C9577F?style=for-the-badge&logo=linux&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum%20%2F%20Kanban-C9577F?style=for-the-badge&logo=trello&logoColor=white)
+
+### 🏊‍♀️ Estudando agora
+
+![C](https://img.shields.io/badge/C-FBC4DA?style=for-the-badge&logo=c&logoColor=8A3D5E)
+![Shell](https://img.shields.io/badge/Shell-FBC4DA?style=for-the-badge&logo=gnubash&logoColor=8A3D5E)
+
+---
+
+### 💗 Projeto em destaque
+
+<p align="center">
+  <a href="https://github.com/walleskalima/Piscina">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=walleskalima&repo=Piscina&bg_color=FFF5F9&title_color=D6336C&icon_color=E4769F&text_color=6B3F52&border_color=F7A1C4" alt="Piscina" />
   </a>
-</div>
+</p>
 
-<div align="center" style="margin-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap;">
-  <img width="32%" height="195px" src="https://github-readme-stats.vercel.app/api?username=walleskalima&show_icons=true&count_private=true&hide_border=true&title_color=663399&icon_color=663399&text_color=c9d1d9&bg_color=0d1117" alt="Walleska Lima's GitHub Stats" /> 
-  <img width="32%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=walleskalima&layout=compact&hide_border=true&title_color=663399&text_color=c9d1d9&bg_color=0d1117" />
-  <img width="32%" src="https://github-profile-trophy.vercel.app/?username=walleskalima&theme=dracula&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" alt="GitHub Trophies" />
-</div>
+### 📊 Meu GitHub
 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=walleskalima&show_icons=true&count_private=true&bg_color=FFF5F9&title_color=D6336C&icon_color=E4769F&text_color=6B3F52&border_color=F7A1C4" alt="estatísticas" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=walleskalima&layout=compact&bg_color=FFF5F9&title_color=D6336C&text_color=6B3F52&border_color=F7A1C4" alt="linguagens" />
+</p>
 
-### Habilidades Principais:
-![C++](https://img.shields.io/badge/-C++-000000?style=for-the-badge&logo=cplusplus&labelColor=330033)&nbsp;
-![C](https://img.shields.io/badge/-C-000000?style=for-the-badge&logo=c&labelColor=330033)&nbsp;
- 
-### Ferramentas:
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-000000?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC&labelColor=330033)&nbsp;
-![Git](https://img.shields.io/badge/-Git-000000?style=for-the-badge&logo=git&labelColor=330033)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-000000?style=for-the-badge&logo=github&labelColor=330033)&nbsp;
-![Windows](https://img.shields.io/badge/-Windows-000000?style=for-the-badge&logo=windows&labelColor=330033)&nbsp;
-![Linux](https://img.shields.io/badge/-Linux-000000?style=for-the-badge&logo=linux&labelColor=330033)&nbsp;
- 
-### Outros Conhecimentos:
-![HTML](https://img.shields.io/badge/-HTML-000000?style=for-the-badge&logo=html5&labelColor=330033)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-000000?style=for-the-badge&logo=CSS3&logoColor=1572B6&labelColor=330033)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=330033&textColor=0D1117)&nbsp;
-![C#](https://img.shields.io/badge/-cSharp-000000?style=for-the-badge&logo=csharp&logoColor=239120&labelColor=330033)&nbsp; 
-![MySQL](https://img.shields.io/badge/-mysql-000000?style=for-the-badge&logo=mysql&logoColor=4479A1&labelColor=330033)&nbsp;
-![Python](https://img.shields.io/badge/-python-000000?style=for-the-badge&logo=python&logoColor=1572B6&labelColor=330033)&nbsp;
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=walleskalima&bg_color=FFF5F9&color=D6336C&line=F7A1C4&point=E4769F&area=true&area_color=FBC4DA&hide_border=true" alt="atividade" />
+</p>
 
-### Estudando neste Momento:
-![HTML](https://img.shields.io/badge/-HTML-000000?style=for-the-badge&logo=html5&labelColor=330033)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-000000?style=for-the-badge&logo=CSS3&logoColor=1572B6&labelColor=330033)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=330033&textColor=0D1117)&nbsp;
-![C#](https://img.shields.io/badge/-cSharp-000000?style=for-the-badge&logo=csharp&logoColor=239120&labelColor=330033)&nbsp;
-![MySQL](https://img.shields.io/badge/-mysql-000000?style=for-the-badge&logo=mysql&logoColor=4479A1&labelColor=330033)&nbsp;
+---
 
-<div align="center">
-  <p align="center"><b>Contador de Visitantes</b></p>  
-  <p align="center"><img align="center" src="https://profile-counter.glitch.me/{walleskaflima}/count.svg" /></p> 
-</div>
+### 💌 Vamos conversar?
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=663399&height=120&section=footer"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/walleskalima"><img src="https://img.shields.io/badge/LinkedIn-E4769F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:walleskafl@gmail.com"><img src="https://img.shields.io/badge/walleskafl@gmail.com-E4769F?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F7A1C4,50:FBC4DA,100:FFE4EF&height=110&section=footer" />

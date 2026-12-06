@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Walleska Lima — dev front-end">
+<title>Walleska Lima — dev front-end</title>
+<style>
+  .float1 { animation: f1 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .float2 { animation: f1 7.5s ease-in-out infinite -2s; transform-box: fill-box; transform-origin: center; }
+  .float3 { animation: f1 5s ease-in-out infinite -1s; transform-box: fill-box; transform-origin: center; }
+  .twinkle { animation: tw 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .twinkle2 { animation: tw 3.4s ease-in-out infinite -1.2s; transform-box: fill-box; transform-origin: center; }
+  .beat { animation: beat 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .caret { animation: blink 1s steps(1) infinite; }
+  .wiggle { animation: wig 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .wave { animation: wave 6s linear infinite; }
+  @keyframes f1 { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-10px) rotate(6deg); } }
+  @keyframes tw { 0%,100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+  @keyframes beat { 0%,100% { transform: scale(1); } 15% { transform: scale(1.18); } 30% { transform: scale(1); } 45% { transform: scale(1.12); } }
+  @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+  @keyframes wig { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+  @keyframes wave { from { transform: translateX(0); } to { transform: translateX(-200px); } }
+</style>
+<defs>
+  <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFEAF2"/><stop offset=".55" stop-color="#FCD6E6"/><stop offset="1" stop-color="#F8BDD6"/>
+  </linearGradient>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="3" cy="3" r="2.2" fill="#fff" opacity=".55"/>
+  </pattern>
+  <clipPath id="hc"><rect width="1000" height="360" rx="34"/></clipPath>
+</defs>
+<g clip-path="url(#hc)">
+<rect width="1000" height="360" fill="url(#hg)"/>
+<rect width="1000" height="360" fill="url(#dots)"/>
+<g transform="translate(120,330) scale(1.2)" fill="#fff" opacity=".9"><circle cx="-40" cy="0" r="34"/><circle cx="0" cy="-18" r="44"/><circle cx="44" cy="0" r="32"/><rect x="-74" y="0" width="150" height="40"/></g>
+<g transform="translate(470,350) scale(1.0)" fill="#fff" opacity=".9"><circle cx="-40" cy="0" r="34"/><circle cx="0" cy="-18" r="44"/><circle cx="44" cy="0" r="32"/><rect x="-74" y="0" width="150" height="40"/></g>
+<g transform="translate(880,335) scale(1.3)" fill="#fff" opacity=".9"><circle cx="-40" cy="0" r="34"/><circle cx="0" cy="-18" r="44"/><circle cx="44" cy="0" r="32"/><rect x="-74" y="0" width="150" height="40"/></g>
+</g>
+<g class="float3" style="animation-duration:9s"><g transform="translate(625,58)">
+  <rect x="6" y="10" width="320" height="210" rx="26" fill="#F7B6D2" opacity=".55"/>
+  <rect width="320" height="210" rx="26" fill="#fff" stroke="#F7B6D2" stroke-width="3"/>
+  <path d="M0,26 Q0,0 26,0 L294,0 Q320,0 320,26 L320,54 L0,54Z" fill="#FBD3E4"/>
+  <line x1="0" y1="54" x2="320" y2="54" stroke="#F7B6D2" stroke-width="3"/>
+  <circle cx="30" cy="27" r="8" fill="#fff"/><circle cx="54" cy="27" r="8" fill="#fff"/><circle cx="78" cy="27" r="8" fill="#E4769F"/>
+  <text x="160.0" y="34" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Consolas','DejaVu Sans Mono',monospace" font-size="17" font-weight="700" fill="#B9466F">oi.js</text>
+  <g transform="translate(286,25)"><path class="beat" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.75)" fill="#E4769F" opacity="1"/></g>
+  <text x="22" y="92" font-family="'JetBrains Mono','Fira Code','Consolas','DejaVu Sans Mono',monospace" font-size="15.5" fill="#6B3F52"><tspan fill="#B9466F" font-weight="700">const</tspan> <tspan fill="#E4769F">walleska</tspan>= {</text><text x="22" y="116" font-family="'JetBrains Mono','Fira Code','Consolas','DejaVu Sans Mono',monospace" font-size="15.5" fill="#6B3F52"><tspan fill="#B9466F" font-weight="700">  foco:</tspan> <tspan fill="#E4769F">'front-end + UI'</tspan>,</text><text x="22" y="140" font-family="'JetBrains Mono','Fira Code','Consolas','DejaVu Sans Mono',monospace" font-size="15.5" fill="#6B3F52"><tspan fill="#B9466F" font-weight="700">  ama:</tspan> <tspan fill="#E4769F">'rosa bebê'</tspan>,</text><text x="22" y="164" font-family="'JetBrains Mono','Fira Code','Consolas','DejaVu Sans Mono',monospace" font-size="15.5" fill="#6B3F52"><tspan fill="#B9466F" font-weight="700">  rumo:</tspan> <tspan fill="#E4769F">'42 São Paulo'</tspan></text><text x="22" y="188" font-family="'JetBrains Mono','Fira Code','Consolas','DejaVu Sans Mono',monospace" font-size="15.5" fill="#6B3F52"><tspan fill="#B9466F" font-weight="700">}</tspan> <tspan fill="#E4769F"></tspan></text><rect class="caret" x="38" y="173" width="9" height="18" rx="2" fill="#E4769F"/>
+</g></g>
+<rect x="56" y="70" width="150" height="34" rx="17" fill="#fff" opacity=".9"/>
+<text x="131" y="93" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#E4769F">oiee, eu sou a</text>
+<text x="54" y="172" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="900" fill="#fff" stroke="#fff" stroke-width="10" stroke-linejoin="round">Walleska Lima</text>
+<text x="54" y="172" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="900" fill="#B9466F">Walleska Lima</text>
+<text x="58" y="214" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#6B3F52">dev front-end · interfaces feitas com carinho</text>
+<rect x="58" y="236" width="90" height="32" rx="16" fill="#fff" stroke="#F7B6D2" stroke-width="2"/>
+<text x="103" y="257" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="800" fill="#E4769F">Angular</text>
+<rect x="158.42000000000002" y="236" width="76" height="32" rx="16" fill="#fff" stroke="#F7B6D2" stroke-width="2"/>
+<text x="197" y="257" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="800" fill="#E4769F">React</text>
+<rect x="244.848" y="236" width="119" height="32" rx="16" fill="#fff" stroke="#F7B6D2" stroke-width="2"/>
+<text x="304" y="257" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="800" fill="#E4769F">TypeScript</text>
+<rect x="373.88800000000003" y="236" width="76" height="32" rx="16" fill="#fff" stroke="#F7B6D2" stroke-width="2"/>
+<text x="412" y="257" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="800" fill="#E4769F">UI/UX</text>
+<g class="wiggle" transform="translate(560,70) scale(1.0)">
+  <path d="M0,0 C-10,-14 -30,-16 -32,-4 C-34,8 -14,10 0,0Z" fill="#E4769F"/>
+  <path d="M0,0 C10,-14 30,-16 32,-4 C34,8 14,10 0,0Z" fill="#E4769F"/>
+  <path d="M-3,2 L-12,24 L-4,20 L0,26 Z" fill="#E4769F" opacity=".85"/>
+  <path d="M3,2 L12,24 L4,20 L0,26 Z" fill="#E4769F" opacity=".85"/>
+  <circle r="6" fill="#B9466F"/>
+  <path d="M-22,-6 C-18,-10 -12,-9 -9,-5" stroke="#fff" stroke-width="2" fill="none" opacity=".6" stroke-linecap="round"/>
+</g>
+<g transform="translate(40,40)"><path class="float1" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(1.0)" fill="#fff" opacity="1"/></g>
+<g transform="translate(590,230)"><path class="float2" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.8)" fill="#E4769F" opacity="0.8"/></g>
+<g transform="translate(960,300)"><path class="float1" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(1.1)" fill="#fff" opacity="1"/></g>
+<g transform="translate(300,40)"><path class="float3" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.6)" fill="#E4769F" opacity="0.6"/></g>
+<g transform="translate(560,190)"><path class="twinkle" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10Z" transform="scale(1.0)" fill="#fff"/></g>
+<g transform="translate(965,40)"><path class="twinkle2" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10Z" transform="scale(0.9)" fill="#fff"/></g>
+<g transform="translate(470,70)"><path class="twinkle2" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10Z" transform="scale(0.7)" fill="#E4769F"/></g>
+<g transform="translate(610,300)"><path class="twinkle" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10Z" transform="scale(0.8)" fill="#fff"/></g>
+</svg>

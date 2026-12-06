@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-label="Tecnologias">
+<title>Tecnologias</title>
+<style>
+  .float1 { animation: f1 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .float2 { animation: f1 7.5s ease-in-out infinite -2s; transform-box: fill-box; transform-origin: center; }
+  .float3 { animation: f1 5s ease-in-out infinite -1s; transform-box: fill-box; transform-origin: center; }
+  .twinkle { animation: tw 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .twinkle2 { animation: tw 3.4s ease-in-out infinite -1.2s; transform-box: fill-box; transform-origin: center; }
+  .beat { animation: beat 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .caret { animation: blink 1s steps(1) infinite; }
+  .wiggle { animation: wig 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .wave { animation: wave 6s linear infinite; }
+  @keyframes f1 { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-10px) rotate(6deg); } }
+  @keyframes tw { 0%,100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+  @keyframes beat { 0%,100% { transform: scale(1); } 15% { transform: scale(1.18); } 30% { transform: scale(1); } 45% { transform: scale(1.12); } }
+  @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+  @keyframes wig { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+  @keyframes wave { from { transform: translateX(0); } to { transform: translateX(-200px); } }
+</style>
+<g transform="translate(10,6)">
+  <rect x="6" y="10" width="970" height="464" rx="26" fill="#F7B6D2" opacity=".55"/>
+  <rect width="970" height="464" rx="26" fill="#fff" stroke="#F7B6D2" stroke-width="3"/>
+  <path d="M0,26 Q0,0 26,0 L944,0 Q970,0 970,26 L970,54 L0,54Z" fill="#FBD3E4"/>
+  <line x1="0" y1="54" x2="970" y2="54" stroke="#F7B6D2" stroke-width="3"/>
+  <circle cx="30" cy="27" r="8" fill="#fff"/><circle cx="54" cy="27" r="8" fill="#fff"/><circle cx="78" cy="27" r="8" fill="#E4769F"/>
+  <text x="485.0" y="34" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Consolas','DejaVu Sans Mono',monospace" font-size="17" font-weight="700" fill="#B9466F">caixinha-de-ferramentas</text>
+  <g transform="translate(936,25)"><path class="beat" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.75)" fill="#E4769F" opacity="1"/></g>
+  <text x="34" y="92" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="900" fill="#E4769F" letter-spacing="1.5">FRONT-END</text>
+<rect x="34" y="106" width="98" height="36" rx="18" fill="#FBD3E4" stroke="#E4769F" stroke-width="2"/>
+<text x="83" y="130" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Angular</text>
+<rect x="142.448" y="106" width="84" height="36" rx="18" fill="#FBD3E4" stroke="#E4769F" stroke-width="2"/>
+<text x="184" y="130" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">React</text>
+<rect x="235.9712" y="106" width="144" height="36" rx="18" fill="#FBD3E4" stroke="#E4769F" stroke-width="2"/>
+<text x="308" y="130" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">React Native</text>
+<rect x="389.87200000000007" y="106" width="129" height="36" rx="18" fill="#FBD3E4" stroke="#E4769F" stroke-width="2"/>
+<text x="454" y="130" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">TypeScript</text>
+<rect x="528.8480000000001" y="106" width="129" height="36" rx="18" fill="#FBD3E4" stroke="#E4769F" stroke-width="2"/>
+<text x="593" y="130" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">JavaScript</text>
+<rect x="667.8240000000001" y="106" width="84" height="36" rx="18" fill="#FBD3E4" stroke="#E4769F" stroke-width="2"/>
+<text x="710" y="130" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">HTML</text>
+<rect x="761.6864" y="106" width="69" height="36" rx="18" fill="#FBD3E4" stroke="#E4769F" stroke-width="2"/>
+<text x="796" y="130" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">CSS</text>
+<text x="34" y="180" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="900" fill="#B9466F" letter-spacing="1.5">BACK-END &amp; DADOS</text>
+<rect x="34" y="194" width="74" height="36" rx="18" fill="#FBD3E4" stroke="#B9466F" stroke-width="2"/>
+<text x="71" y="218" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Java</text>
+<rect x="118.0256" y="194" width="134" height="36" rx="18" fill="#FBD3E4" stroke="#B9466F" stroke-width="2"/>
+<text x="185" y="218" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Spring Boot</text>
+<rect x="262.4288" y="194" width="114" height="36" rx="18" fill="#FBD3E4" stroke="#B9466F" stroke-width="2"/>
+<text x="319" y="218" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">API REST</text>
+<rect x="386.48" y="194" width="69" height="36" rx="18" fill="#FBD3E4" stroke="#B9466F" stroke-width="2"/>
+<text x="421" y="218" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">SQL</text>
+<rect x="465.0784" y="194" width="101" height="36" rx="18" fill="#FBD3E4" stroke="#B9466F" stroke-width="2"/>
+<text x="516" y="218" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">PL/SQL</text>
+<rect x="576.24" y="194" width="93" height="36" rx="18" fill="#FBD3E4" stroke="#B9466F" stroke-width="2"/>
+<text x="623" y="218" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">MySQL</text>
+<rect x="679.6" y="194" width="93" height="36" rx="18" fill="#FBD3E4" stroke="#B9466F" stroke-width="2"/>
+<text x="726" y="218" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Python</text>
+<rect x="782.6208" y="194" width="112" height="36" rx="18" fill="#FBD3E4" stroke="#B9466F" stroke-width="2"/>
+<text x="838" y="218" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Power BI</text>
+<rect x="34" y="240" width="79" height="36" rx="18" fill="#FBD3E4" stroke="#B9466F" stroke-width="2"/>
+<text x="74" y="264" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Excel</text>
+<text x="34" y="314" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="900" fill="#C9577F" letter-spacing="1.5">FERRAMENTAS &amp; JEITO DE TRABALHAR</text>
+<rect x="34" y="328" width="60" height="36" rx="18" fill="#FBD3E4" stroke="#C9577F" stroke-width="2"/>
+<text x="64" y="352" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Git</text>
+<rect x="104.4576" y="328" width="91" height="36" rx="18" fill="#FBD3E4" stroke="#C9577F" stroke-width="2"/>
+<text x="150" y="352" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">GitHub</text>
+<rect x="205.4432" y="328" width="103" height="36" rx="18" fill="#FBD3E4" stroke="#C9577F" stroke-width="2"/>
+<text x="257" y="352" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">VS Code</text>
+<rect x="317.9616" y="328" width="79" height="36" rx="18" fill="#FBD3E4" stroke="#C9577F" stroke-width="2"/>
+<text x="358" y="352" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Linux</text>
+<rect x="407.4144" y="328" width="89" height="36" rx="18" fill="#FBD3E4" stroke="#C9577F" stroke-width="2"/>
+<text x="452" y="352" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Scrum</text>
+<rect x="506.704" y="328" width="93" height="36" rx="18" fill="#FBD3E4" stroke="#C9577F" stroke-width="2"/>
+<text x="553" y="352" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Kanban</text>
+<text x="34" y="402" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="900" fill="#D98AAE" letter-spacing="1.5">ESTUDANDO AGORA</text>
+<rect x="34" y="416" width="46" height="36" rx="18" fill="#FBD3E4" stroke="#D98AAE" stroke-width="2"/>
+<text x="57" y="440" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">C</text>
+<rect x="89.53280000000001" y="416" width="75" height="36" rx="18" fill="#FBD3E4" stroke="#D98AAE" stroke-width="2"/>
+<text x="127" y="440" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">Shell</text>
+<rect x="174.91520000000003" y="416" width="127" height="36" rx="18" fill="#FBD3E4" stroke="#D98AAE" stroke-width="2"/>
+<text x="238" y="440" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#6B3F52">algoritmos</text>
+</g><g class="wiggle" transform="translate(955,30) scale(0.7)">
+  <path d="M0,0 C-10,-14 -30,-16 -32,-4 C-34,8 -14,10 0,0Z" fill="#E4769F"/>
+  <path d="M0,0 C10,-14 30,-16 32,-4 C34,8 14,10 0,0Z" fill="#E4769F"/>
+  <path d="M-3,2 L-12,24 L-4,20 L0,26 Z" fill="#E4769F" opacity=".85"/>
+  <path d="M3,2 L12,24 L4,20 L0,26 Z" fill="#E4769F" opacity=".85"/>
+  <circle r="6" fill="#B9466F"/>
+  <path d="M-22,-6 C-18,-10 -12,-9 -9,-5" stroke="#fff" stroke-width="2" fill="none" opacity=".6" stroke-linecap="round"/>
+</g>
+</svg>

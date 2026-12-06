@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Sobre mim">
+<title>Sobre mim</title>
+<style>
+  .float1 { animation: f1 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .float2 { animation: f1 7.5s ease-in-out infinite -2s; transform-box: fill-box; transform-origin: center; }
+  .float3 { animation: f1 5s ease-in-out infinite -1s; transform-box: fill-box; transform-origin: center; }
+  .twinkle { animation: tw 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .twinkle2 { animation: tw 3.4s ease-in-out infinite -1.2s; transform-box: fill-box; transform-origin: center; }
+  .beat { animation: beat 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .caret { animation: blink 1s steps(1) infinite; }
+  .wiggle { animation: wig 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .wave { animation: wave 6s linear infinite; }
+  @keyframes f1 { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-10px) rotate(6deg); } }
+  @keyframes tw { 0%,100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+  @keyframes beat { 0%,100% { transform: scale(1); } 15% { transform: scale(1.18); } 30% { transform: scale(1); } 45% { transform: scale(1.12); } }
+  @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+  @keyframes wig { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+  @keyframes wave { from { transform: translateX(0); } to { transform: translateX(-200px); } }
+</style>
+<g transform="translate(10,6)">
+  <rect x="6" y="10" width="970" height="304" rx="26" fill="#F7B6D2" opacity=".55"/>
+  <rect width="970" height="304" rx="26" fill="#fff" stroke="#F7B6D2" stroke-width="3"/>
+  <path d="M0,26 Q0,0 26,0 L944,0 Q970,0 970,26 L970,54 L0,54Z" fill="#FBD3E4"/>
+  <line x1="0" y1="54" x2="970" y2="54" stroke="#F7B6D2" stroke-width="3"/>
+  <circle cx="30" cy="27" r="8" fill="#fff"/><circle cx="54" cy="27" r="8" fill="#fff"/><circle cx="78" cy="27" r="8" fill="#E4769F"/>
+  <text x="485.0" y="34" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Consolas','DejaVu Sans Mono',monospace" font-size="17" font-weight="700" fill="#B9466F">sobre-mim.md</text>
+  <g transform="translate(936,25)"><path class="beat" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.75)" fill="#E4769F" opacity="1"/></g>
+  <g transform="translate(40,98)"><path class="" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.62)" fill="#E4769F" opacity="1"/></g>
+<text x="64" y="104" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" fill="#6B3F52">Dev com foco em <tspan font-weight="800" fill="#B9466F">front-end e UI</tspan>: interfaces bonitas, responsivas e fáceis de usar</text>
+<g transform="translate(40,142)"><path class="" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.62)" fill="#F7B6D2" opacity="1"/></g>
+<text x="64" y="148" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" fill="#6B3F52">Tecnóloga em <tspan font-weight="800" fill="#B9466F">Análise e Desenvolvimento de Sistemas</tspan> pela SPTech School</text>
+<g transform="translate(40,186)"><path class="" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.62)" fill="#E4769F" opacity="1"/></g>
+<text x="64" y="192" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" fill="#6B3F52">Já fiz sistema de faturamento com <tspan font-weight="800" fill="#B9466F">Angular + Java Spring Boot</tspan>, suporte N1 e FinOps/Dados</text>
+<g transform="translate(40,230)"><path class="" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.62)" fill="#F7B6D2" opacity="1"/></g>
+<text x="64" y="236" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" fill="#6B3F52">Selecionada pra <tspan font-weight="800" fill="#B9466F">Piscina da 42 São Paulo</tspan> (jan/2027), treinando C todo dia</text>
+<g transform="translate(40,274)"><path class="" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.62)" fill="#E4769F" opacity="1"/></g>
+<text x="64" y="280" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" fill="#6B3F52">Moro em <tspan font-weight="800" fill="#B9466F">São Paulo</tspan>, e meu lugar favorito no código é o CSS</text>
+</g><g transform="translate(960,300)"><path class="twinkle" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10Z" transform="scale(0.9)" fill="#E4769F"/></g>
+</svg>

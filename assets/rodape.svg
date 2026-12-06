@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Obrigada pela visita!">
+<title>Obrigada pela visita!</title>
+<style>
+  .float1 { animation: f1 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .float2 { animation: f1 7.5s ease-in-out infinite -2s; transform-box: fill-box; transform-origin: center; }
+  .float3 { animation: f1 5s ease-in-out infinite -1s; transform-box: fill-box; transform-origin: center; }
+  .twinkle { animation: tw 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .twinkle2 { animation: tw 3.4s ease-in-out infinite -1.2s; transform-box: fill-box; transform-origin: center; }
+  .beat { animation: beat 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .caret { animation: blink 1s steps(1) infinite; }
+  .wiggle { animation: wig 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .wave { animation: wave 6s linear infinite; }
+  @keyframes f1 { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-10px) rotate(6deg); } }
+  @keyframes tw { 0%,100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+  @keyframes beat { 0%,100% { transform: scale(1); } 15% { transform: scale(1.18); } 30% { transform: scale(1); } 45% { transform: scale(1.12); } }
+  @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+  @keyframes wig { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+  @keyframes wave { from { transform: translateX(0); } to { transform: translateX(-200px); } }
+</style>
+<path d="M0,60 Q125,10 250,60 T500,60 T750,60 T1000,60 L1000,150 L0,150Z" fill="#FBD3E4"/>
+<path d="M0,85 Q125,45 250,85 T500,85 T750,85 T1000,85 L1000,150 L0,150Z" fill="#F7B6D2"/>
+<text x="500" y="128" text-anchor="middle" font-family="'Nunito','Quicksand','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">obrigada pela visita! volte sempre</text>
+<g transform="translate(290,121)"><path class="beat" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.7)" fill="#fff" opacity="1"/></g>
+<g transform="translate(710,121)"><path class="beat" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.7)" fill="#fff" opacity="1"/></g>
+<g transform="translate(120,40)"><path class="twinkle" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10Z" transform="scale(0.9)" fill="#E4769F"/></g>
+<g transform="translate(880,30)"><path class="twinkle2" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10Z" transform="scale(0.8)" fill="#E4769F"/></g>
+<g transform="translate(500,30)"><path class="float1" d="M0,-5 C-5,-13 -17,-7 -11,3 L0,13 L11,3 C17,-7 5,-13 0,-5Z" transform="scale(0.9)" fill="#E4769F" opacity="1"/></g>
+</svg>
